@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there 👋 I'm Abner
+-High School Student
+-I'm from México
+-I like programming and the logic behind certain things
 
-<!--
-**Abnerstudio/AbnerStudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# I'm currently working on:
+-Learn the basics of **Phyton** and **C++**
+-Understand data structures and some practices in MySQL
+-Develop previous skills
 
-Here are some ideas to get you started:
+# About me:
+I am very patient and I like to learn new things
+I like cats, pibbles and minecraft
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Instagram:
+https://www.instagram.com/abner._zef?igsh=OGVqZjE4ejM1cXli
